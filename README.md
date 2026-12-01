@@ -1,14 +1,18 @@
-# Hi
+<div align="center">
 
-![GitHub Streak](https://streak-stats.demolab.com?user=HodgeWen&theme=transparent&hide_border=true)
-![Visitor Badge](https://komarev.com/ghpvc/?username=HodgeWen&label=Profile%20Views&color=0e75b6&style=flat)
+  <!-- 1. 顶部：GitHub 综合数据概览（包含总提交数、Star数、贡献曲线） -->
+  <img src="https://vercel.app" width="100%" />
 
----
+  <!-- 2. 中部：双语言统计卡片（左侧按仓库数，右侧按 Commit 次数，左右并排） -->
+  <p>
+    <img src="https://vercel.app" width="49%" />
+    <img src="https://vercel.app" width="49%" />
+  </p>
 
-## 留言板
+  <!-- 3. 底部：提交时段分布（左）与综合统计（右） -->
+  <p>
+    <img src="https://vercel.app" width="49%" />
+    <img src="https://vercel.app" width="49%" />
+  </p>
 
-- GitHub: https://github.com/HodgeWen
-- Email: emailatwen@gmail.com
-
----
-
+</div>
